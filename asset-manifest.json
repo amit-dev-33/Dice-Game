@@ -1,0 +1,20 @@
+{
+  "files": {
+    "main.css": "/Dice-Game/static/css/main.70cb6461.css",
+    "main.js": "/Dice-Game/static/js/main.77ee1dcc.js",
+    "static/media/dices 1.png": "/Dice-Game/static/media/dices 1.7bee9eff36ff7895735c.png",
+    "static/media/dice_6.png": "/Dice-Game/static/media/dice_6.b3bce46c8cf2ff28e976.png",
+    "static/media/dice_5.png": "/Dice-Game/static/media/dice_5.13a221dca44b7c93baaf.png",
+    "static/media/dice_4.png": "/Dice-Game/static/media/dice_4.dc63ac133b333dd9128e.png",
+    "static/media/dice_3.png": "/Dice-Game/static/media/dice_3.e7ab04f38f1986e9981f.png",
+    "static/media/dice_2.png": "/Dice-Game/static/media/dice_2.d2b30201f8a59baff2e4.png",
+    "static/media/dice_1.png": "/Dice-Game/static/media/dice_1.90e19ea20c1ed5ab2515.png",
+    "index.html": "/Dice-Game/index.html",
+    "main.70cb6461.css.map": "/Dice-Game/static/css/main.70cb6461.css.map",
+    "main.77ee1dcc.js.map": "/Dice-Game/static/js/main.77ee1dcc.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.70cb6461.css",
+    "static/js/main.77ee1dcc.js"
+  ]
+}
